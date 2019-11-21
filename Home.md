@@ -1,4 +1,4 @@
-# This is a Wiki for Assignment #35 in CO300
+# This is a Wiki for Assignment #35(Upgrade AQM Eval Suite) in CO300
 ## Weekly progress
 ### September 15 - September 21, 2019
 - Completed the setting up of Github repository for this project.
